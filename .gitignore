@@ -1,0 +1,28 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Archives & distribution
+*.xcarchive
+*.ipa
+*.zip
+*.dmg
+
+# Swift Package Manager
+.build/
+Packages/
+
+# Misc
+*.swp
+*~
