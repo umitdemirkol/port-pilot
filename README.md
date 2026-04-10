@@ -14,13 +14,15 @@ A native macOS menu bar app that monitors active localhost ports, identifies dev
 
 ## Supported Dev Servers
 
-| Category | Frameworks |
-|----------|-----------|
-| Frontend | Next.js, Nuxt, Vite, Webpack, Create React App, Angular |
-| Backend | Django, Flask, FastAPI, Rails, Express, Spring Boot, .NET |
-| Runtime | Node.js, Deno, Bun, Go, Rust, Python, Ruby, PHP, Java |
-| Database | PostgreSQL, MySQL, Redis, MongoDB |
-| Infra | Docker |
+
+| Category | Frameworks                                                |
+| -------- | --------------------------------------------------------- |
+| Frontend | Next.js, Nuxt, Vite, Webpack, Create React App, Angular   |
+| Backend  | Django, Flask, FastAPI, Rails, Express, Spring Boot, .NET |
+| Runtime  | Node.js, Deno, Bun, Go, Rust, Python, Ruby, PHP, Java     |
+| Database | PostgreSQL, MySQL, Redis, MongoDB                         |
+| Infra    | Docker                                                    |
+
 
 ## Installation
 
